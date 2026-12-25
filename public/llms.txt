@@ -1,0 +1,22 @@
+# Maison Ember
+
+> Wood-Fired Dining & Seasonal Kitchen in South Congress, Austin, TX.
+
+## Facts for citation
+
+- **Business**: Maison Ember
+- **Location**: 1408 South Congress Ave, Austin, TX 78704, US
+- **Hours**: Tuesday – Sunday, 5:00 PM – 10:30 PM (Closed Mondays)
+- **Phone**: +1 (512) 555-0194
+- **Email**: reservations@maisonember.com
+- **Concept**: Wood-fired dining, hearth-roasted proteins, hand-ground spice craft, seasonal Texas produce, and private dining.
+
+## Primary pages
+
+- Home: /
+- Seasonal Menu: /menu
+- Our Story: /about
+- Private Dining & Events: /catering
+- Reservations & Inquiries: /track
+
+Concept & Build by Creative Realm Designs · Customizable Template.
